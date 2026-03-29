@@ -1,6 +1,10 @@
 {
   "dependencies": {
     "@tailwindcss/cli": "^4.2.1",
+    "sortablejs": "^1.15.7",
     "tailwindcss": "^4.2.1"
+  },
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./input.css -o ./output.css --watch"
   }
 }
